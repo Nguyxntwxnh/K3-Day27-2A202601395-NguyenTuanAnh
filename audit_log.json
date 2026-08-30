@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-08-30T02:34:39.599473+00:00",
+    "agent_id": "system",
+    "action": "increase_credit_limit",
+    "confidence": 0.99,
+    "reviewer_id": "tester1",
+    "decision": "approve"
+  },
+  {
+    "timestamp": "2026-08-30T02:34:47.014622+00:00",
+    "agent_id": "system",
+    "action": "send_email_and_discount",
+    "confidence": 0.99,
+    "reviewer_id": "cli_admin",
+    "decision": "edit"
+  },
+  {
+    "timestamp": "2026-08-30T02:34:47.020880+00:00",
+    "agent_id": "system",
+    "action": "send_email",
+    "confidence": 0.9,
+    "reviewer_id": "auto",
+    "decision": "auto_execute"
+  }
+]
